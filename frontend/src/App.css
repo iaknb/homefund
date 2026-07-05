@@ -1,0 +1,18 @@
+.app {
+  width: min(100% - 32px, 1000px);
+  margin: auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.summary-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+.summary-card {
+  padding: 20px;
+  background-color: bisque;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(0 0 0 /15%)
+}
